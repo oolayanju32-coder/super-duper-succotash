@@ -1,0 +1,141 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #111;
+    color: white;
+}
+
+/*header*/
+header {
+    width: 100;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    transition: background 0.3s;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+nav h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #1e90ff;
+}
+
+#theme-toggle{
+    border: none;
+    background: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/*section*/
+section {
+    padding: 80px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(120deg, #1e1e1e, #2a2a2a);
+    border-radius: 15px;
+    margin-bottom: 50px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #aaa;
+}
+
+.project-card {
+    background: #222;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+section h2 {
+    font-size: 3 rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/*footer*/
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #000;
+    color: #fff;
+    border-top: 2px solid #1e90ff;
+    margin-top: 50px;
+}
+
+/*Light Mode overrides*/
+body.light-mode {
+    background-color: #f4f4f4;
+    color: #111;
+}
+
+body.light-mode nav {
+    background-color: #fff;
+}
+
+body.light-mode .project-card {
+    background-color: #ddd;
+}
+
+body.light-mode footer {
+    background-color: #f4f4f4;
+    color: #111;
+    border-top-color: #1e90ff;
+}
+
+body.light-mode .hero {
+    background: linear-gradient(120deg, #e0e0e0, #ccc);
+}
+
+/*Resposive Design*/
+@media (max-width: 768px){
+    .team-container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px){
+    .team-container{
+        grid-template-columns: 1fr;
+    }
+}
